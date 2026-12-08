@@ -1,0 +1,33 @@
+# Costa Voice Changer
+
+Troca de voz em tempo real para **GTA RP, Discord, jogos e gravação**, feito pelo canal **Costa JR** ([youtube.com/@eucostajr](https://www.youtube.com/@eucostajr)).
+
+## Baixar
+
+👉 **[Baixe a versão mais nova aqui](https://github.com/CostaSurvivor/costa-voice-changer/releases/latest)**: é o arquivo `CostaVoiceChanger-Setup.exe`.
+
+Depois de instalado, o próprio app avisa quando sai versão nova e se atualiza com um clique.
+
+## O que ele faz
+
+- Mais de 35 vozes: Assinatura Costa, personagens de RP (policial no rádio, bandido mascarado, gângster, velho, mulher, criança...) e efeitos (robô, fantasma, demônio, alien...)
+- Vozes rápidas com **Alt+1 a Alt+6**, liga/desliga com **F8**
+- Redução de ruído de fundo
+- Soundboard que toca no jogo junto com a sua voz
+- Gravação da voz modificada e da original ao mesmo tempo
+- Overlay da voz atual para o OBS
+- Aplicar a voz em arquivos de áudio e vídeo
+
+## Como usar no jogo / Discord
+
+1. Abra o Costa Voice Changer, escolha a voz e clique em **LIGAR**.
+2. Em "Enviar voz para", deixe **CABLE Input**.
+3. No jogo ou no Discord, escolha **CABLE Output** como microfone.
+
+## Aviso do Windows
+
+Na primeira vez, o Windows pode mostrar "O Windows protegeu o computador". Clique em **Mais informações → Executar assim mesmo**.
+
+## Créditos
+
+O microfone virtual é o **VB-CABLE**, da VB-Audio Software, distribuído junto no modelo donationware. Se ele for útil para você, apoie o criador: https://vb-audio.com/Cable/
