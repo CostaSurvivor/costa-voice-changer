@@ -17,6 +17,10 @@ Depois de instalado, o próprio app avisa quando sai versão nova e se atualiza 
 - Gravação da voz modificada e da original ao mesmo tempo
 - Overlay da voz atual para o OBS
 - **Studio Autotune**: cante em cima de um beat com autotune ao vivo no fone e grave a música pronta
+- **A letra se escreve sozinha** enquanto você canta (Whisper no seu PC), teleprompter e takes com player
+- Delay de trap, dobra de voz, harmonia automática e mudar o tom do beat
+- **Personagens de RP** com voz, som de entrada e história, e **push-to-talk**
+- Limpar o áudio de vários vídeos de uma vez (sem ruído e no volume do YouTube)
 - Aplicar a voz em arquivos de áudio e vídeo
 
 ## Como usar no jogo / Discord
@@ -30,5 +34,10 @@ Depois de instalado, o próprio app avisa quando sai versão nova e se atualiza 
 Na primeira vez, o Windows pode mostrar "O Windows protegeu o computador". Clique em **Mais informações → Executar assim mesmo**.
 
 ## Créditos
+
+Criado por **Costa JR**: [youtube.com/@eucostajr](https://www.youtube.com/@eucostajr). Ouça também o **MC Costa**, o original: [youtube.com/@mccosta_original](https://www.youtube.com/@mccosta_original).
+
+A transcrição usa o Whisper (OpenAI) via faster-whisper.
+
 
 O microfone virtual é o **VB-CABLE**, da VB-Audio Software, distribuído junto no modelo donationware. Se ele for útil para você, apoie o criador: https://vb-audio.com/Cable/
