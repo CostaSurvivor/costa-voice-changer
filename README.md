@@ -16,6 +16,7 @@ Depois de instalado, o próprio app avisa quando sai versão nova e se atualiza 
 - Soundboard que toca no jogo junto com a sua voz
 - Gravação da voz modificada e da original ao mesmo tempo
 - Overlay da voz atual para o OBS
+- **Studio Autotune**: cante em cima de um beat com autotune ao vivo no fone e grave a música pronta
 - Aplicar a voz em arquivos de áudio e vídeo
 
 ## Como usar no jogo / Discord
